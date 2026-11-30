@@ -104,15 +104,15 @@
   {
     "id": 5,
     "type": "single",
-    "text": "Em hãy cho biết, cài đặt thiết bị di động nào cho phép ứng dụng theo dõi vị trí của em?",
+    "text": "Em hãy cho biết, giao thức nào đảm bảo kết nối an toàn và được mã hoá giữa trình duyệt web và trang web?",
     "image": "",
     "options": [
-      { "value": "A", "label": "A. Cài đặt độ sáng màn hình" },
-      { "value": "B", "label": "B. Cài đặt thông báo" },
-      { "value": "C", "label": "C. Cài đặt Wifi" },
-      { "value": "D", "label": "D. Cài đặt vị trí" }
+      { "value": "A", "label": "A. SMTP" },
+      { "value": "B", "label": "B. HTTPS" },
+      { "value": "C", "label": "C. FTP" },
+      { "value": "D", "label": "D. HTTP" }
     ],
-    "correct": "D"
+    "correct": "B"
   },
   {
     "id": 6,
@@ -297,30 +297,41 @@
   },
   {
     "id": 16,
-    "type": "tf",
-    "text": "Với mỗi câu phát biểu về việc thu thập dữ liệu, em hãy chọn Có nếu nguồn đó thu thập dữ liệu và hoạt động sử dụng của em hoặc Không nếu Không phải",
+    "type": "drag",
+    "text": "Em cần mô tả các bước xảy ra khi dùng trình duyệt web của mình để truy cập www.companypro.net. Hoàn thành các câu dưới đây bằng cách chọn đúng tùy chọn từ mỗi danh sách thả xuống.",
     "image": "",
-    "rows": [
+    "items": [
       {
-        "name": "OT1q16_1",
-        "label": "Google",
-        "correct": "Có"
+        "id": "item1",
+        "label": "Máy chủ web (Web Server)",
+        "target": "zone1"
       },
       {
-        "name": "OT1q16_2",
-        "label": "GPS ô tô",
-        "correct": "Có"
+        "id": "item2",
+        "label": "Trang (Webpage)",
+        "target": "zone2"
       },
       {
-        "name": "OT1q16_3",
-        "label": "Điện thoại thông minh",
-        "correct": "Không"
+        "id": "item3",
+        "label": "Trình duyệt web (Web Browser)",
+        "target": "zone3"
       },
       {
-        "name": "OT1q16_4",
-        "label": "Mạng xã hội",
-        "correct": "Có"
+        "id": "item4",
+        "label": "Địa chỉ IP",
+        "target": "zone1"
       }
+    ],
+    "zones": [
+      {
+        "id": "zone1",
+        "label": "Kết nối được thiết lập đến ..."
+      },
+      {
+        "id": "zone2",
+        "label": "... được gửi đến máy tính của người dùng"
+      },
+      { "id": "zone3", "label": "... hiển thị trang web" }
     ]
   },
   {
@@ -618,42 +629,16 @@
   },
   {
     "id": 30,
-    "type": "drag",
-    "text": "Em cần mô tả các bước xảy ra khi dùng trình duyệt web của mình để truy cập www.companypro.net. Hoàn thành các câu dưới đây bằng cách chọn đúng tùy chọn từ mỗi danh sách thả xuống.",
+    "type": "single",
+    "text": "Em hãy cho biết, giao thức nào đảm bảo kết nối an toàn và được mã hoá giữa trình duyệt web và trang web?",
     "image": "",
-    "items": [
-      {
-        "id": "item1",
-        "label": "Máy chủ web (Web Server)",
-        "target": "zone1"
-      },
-      {
-        "id": "item2",
-        "label": "Trang (Webpage)",
-        "target": "zone2"
-      },
-      {
-        "id": "item3",
-        "label": "Trình duyệt web (Web Browser)",
-        "target": "zone3"
-      },
-      {
-        "id": "item4",
-        "label": "Địa chỉ IP",
-        "target": "zone1"
-      }
+    "options": [
+      { "value": "A", "label": "A. SMTP" },
+      { "value": "B", "label": "B. HTTPS" },
+      { "value": "C", "label": "C. FTP" },
+      { "value": "D", "label": "D. HTTP" }
     ],
-    "zones": [
-      {
-        "id": "zone1",
-        "label": "Kết nối được thiết lập đến ..."
-      },
-      {
-        "id": "zone2",
-        "label": "... được gửi đến máy tính của người dùng"
-      },
-      { "id": "zone3", "label": "... hiển thị trang web" }
-    ]
+    "correct": "B"
   },
   {
     "id": 31,

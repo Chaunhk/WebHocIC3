@@ -1,75 +1,29 @@
 [
   {
     "id": 1,
-    "type": "single",
-    "text": "Em hãy cho biết, loại trực quan hóa dữ liệu nào là tốt nhất để so sánh các danh mục hoặc nhóm dữ liệu khác nhau?",
-    "image": "",
-    "options": [
-      { "value": "A", "label": "A. Biểu đồ phân tán (Scatter Plot)" },
-      { "value": "B", "label": "B. Biểu đồ đường (Line Graphs)" },
-      { "value": "C", "label": "C. Bảng (Table)" },
-      { "value": "D", "label": "D. Biểu đồ Histogram" }
-    ],
-    "correct": "B"
-  },
-  {
-    "id": 2,
-    "type": "drag",
-    "text": "Em hãy di chuyển từng hành động từ danh sách ở bên phải sang phím tắt tương ứng ở bên trái",
-    "image": "",
-    "items": [
-      { "id": "item1", "label": "Hoàn tác (Undo)", "target": "zone1" },
-      { "id": "item2", "label": "Cắt (Cut)", "target": "zone2" },
-      { "id": "item3", "label": "Sao chép (Copy)", "target": "zone3" },
-      { "id": "item4", "label": "Dán (Paste)", "target": "zone4" },
-      { "id": "item5", "label": "Lưu (Save)", "target": "zone5" }
-    ],
-    "zones": [
-      { "id": "zone1", "label": "Ctrl + Z" },
-      { "id": "zone2", "label": "Ctrl + X" },
-      { "id": "zone3", "label": "Ctrl + C" },
-      { "id": "zone4", "label": "Ctrl + V" },
-      { "id": "zone5", "label": "Ctrl + S" }
-    ]
-  },
-  {
-    "id": 3,
-    "type": "single",
-    "text": "Em hãy cho biết, tính năng tự động sửa lỗi chính tả khi gõ là gì?",
-    "image": "",
-    "options": [
-      { "value": "A", "label": "A. Tự động hoàn thành (Autocomplete)" },
-      { "value": "B", "label": "B. Dữ liệu (Data)" },
-      { "value": "C", "label": "C. Tự động sửa (Autocorrect)" },
-      { "value": "D", "label": "D. Chú thích cuối trang (Footnote)" }
-    ],
-    "correct": "C"
-  },
-  {
-    "id": 4,
     "type": "tf",
     "text": "Với mỗi câu phát biểu, em hãy chọn Đúng nếu định nghĩa đó là chính xác hoặc chọn Sai nếu không phải.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q4_1",
+        "name": "OT3q1_1",
         "label": "Đạo văn (Plagiarism) là sao chép tác phẩm của người khác và giả vờ như đó là của em",
         "correct": "Đúng"
       },
       {
-        "name": "OT3q4_2",
+        "name": "OT3q1_2",
         "label": "Tự động hoàn thành (AutoComplete) là khi máy tính tự động gợi ý từ ngữ trong khi em gõ",
         "correct": "Đúng"
       },
       {
-        "name": "OT3q4_3",
+        "name": "OT3q1_3",
         "label": "Tự sửa (Auto Correct) là khi máy tính tự động sửa đáp án của những bài toán cho em",
         "correct": "Sai"
       }
     ]
   },
   {
-    "id": 5,
+    "id": 2,
     "type": "drag",
     "text": "Em hãy di chuyển mỗi loại dữ liệu từ danh sách ở bên phải sang mô tả tương ứng ở bên trái.",
     "image": "",
@@ -94,7 +48,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 3,
     "type": "drag",
     "text": "Em hãy di chuyển từng thuật ngữ từ danh sách ở bên phải sang mô tả tương ứng ở bên trái.",
     "image": "",
@@ -121,7 +75,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 4,
     "type": "single",
     "text": "Em có thể sử dụng phím tắt nào để dán thông tin sau khi sao chép hoặc cắt?",
     "image": "",
@@ -134,7 +88,7 @@
     "correct": "C"
   },
   {
-    "id": 8,
+    "id": 5,
     "type": "single",
     "text": "Em có thể sử dụng phím tắt nào để hoàn tác nội dung cuối cùng em đã nhập trong tài liệu?",
     "image": "",
@@ -147,7 +101,7 @@
     "correct": "B"
   },
   {
-    "id": 9,
+    "id": 6,
     "type": "single",
     "text": "Em hãy cho biết, phát biểu nào sau đây thể hiện sự thiên kiến?",
     "image": "",
@@ -172,7 +126,7 @@
     "correct": "B"
   },
   {
-    "id": 10,
+    "id": 7,
     "type": "single",
     "text": "Em sẽ sử dụng hội nghị truyền hình như thế nào để cộng tác kỹ thuật số trong một dự án nhóm?",
     "image": "",
@@ -194,7 +148,7 @@
     "correct": "C"
   },
   {
-    "id": 11,
+    "id": 8,
     "type": "single",
     "text": "Em hãy cho biết, mục đích của việc đưa chủ đề vào email là gì?",
     "image": "",
@@ -210,7 +164,7 @@
     "correct": "A"
   },
   {
-    "id": 12,
+    "id": 9,
     "type": "single",
     "text": "Em hãy cho biết, biểu tượng cảm xúc (Emoji) phù hợp với loại giao tiếp kỹ thuật số nào?",
     "image": "",
@@ -226,7 +180,7 @@
     "correct": "A"
   },
   {
-    "id": 13,
+    "id": 10,
     "type": "drag",
     "text": "Với mỗi ví dụ về giao tiếp, em hãy chọn nền tảng giao tiếp kỹ thuật số thích hợp.",
     "image": "",
@@ -251,7 +205,7 @@
     ]
   },
   {
-    "id": 14,
+    "id": 11,
     "type": "drag",
     "text": "Em hãy di chuyển danh sách công nghệ ở bên phải với cách sử dụng phù hợp ở bên trái tương ứng.",
     "image": "",
@@ -285,7 +239,7 @@
     ]
   },
   {
-    "id": 15,
+    "id": 12,
     "type": "single",
     "text": "Em hãy cho biết, thuật ngữ thiên kiến (Bias) có nghĩa là gì trong truyền thông kỹ thuật số?",
     "image": "",
@@ -310,7 +264,7 @@
     "correct": "B"
   },
   {
-    "id": 16,
+    "id": 13,
     "type": "single",
     "text": "Em đang trong một cuộc gọi video, em nên làm gì khi cần rời khỏi máy tính một thời gian ngắn?",
     "image": "",
@@ -326,7 +280,7 @@
     "correct": "C"
   },
   {
-    "id": 17,
+    "id": 14,
     "type": "single",
     "text": "Em hãy cho biết, ví dụ về giao tiếp bằng lời nói phù hợp trong cuộc gọi điện video là gì?",
     "image": "",
@@ -345,7 +299,7 @@
     "correct": "B"
   },
   {
-    "id": 18,
+    "id": 15,
     "type": "single",
     "text": "Em hãy cho biết, định nghĩa của giao tiếp kỹ thuật số giữa các cá nhân là gì?",
     "image": "",
@@ -361,7 +315,7 @@
     "correct": "C"
   },
   {
-    "id": 19,
+    "id": 16,
     "type": "single",
     "text": "Em được giáo viên giảng bài qua ứng dụng video phát trực tiếp. Ứng dụng cho phép em gửi tin nhắn, bật camera và micro. Trong buổi học, có những thời điểm em cần thông báo một cách phù hợp cho giáo viên rằng em đang chăm chú lắng nghe và hiểu bài. Em nên làm gì?",
     "image": "",
@@ -380,7 +334,7 @@
     "correct": "B"
   },
   {
-    "id": 20,
+    "id": 17,
     "type": "single",
     "text": "Em sẽ tìm tên và thông tin liên hệ của ai đó ở đâu trong email?",
     "image": "",
@@ -393,7 +347,7 @@
     "correct": "D"
   },
   {
-    "id": 21,
+    "id": 18,
     "type": "single",
     "text": "Em hãy cho biết, tùy chọn nào dưới đây là ví dụ về giao tiếp không đồng bộ (Asynchronous Communication)?",
     "image": "",
@@ -409,81 +363,81 @@
     "correct": "B"
   },
   {
-    "id": 22,
+    "id": 19,
     "type": "tf",
     "text": "Với mỗi phát biểu sau, em hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc chọn Không nếu không phải.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q22_0",
+        "name": "OT3q19_0",
         "label": "Hidden",
         "correct": "Có"
       },
       {
-        "name": "OT3q22_1",
+        "name": "OT3q19_1",
         "label": "Laptop đang được giảm giá 40%",
         "correct": "Không"
       },
       {
-        "name": "OT3q22_2",
+        "name": "OT3q19_2",
         "label": "Đặt hàng ngay hôm nay để được giao hàng miễn phí",
         "correct": "Không"
       },
       {
-        "name": "OT3q22_3",
+        "name": "OT3q19_3",
         "label": "Chúng tôi có đủ mọi cấu hình",
         "correct": "Không"
       }
     ]
   },
   {
-    "id": 23,
+    "id": 20,
     "type": "tf",
     "text": "Với mỗi câu phát biểu trong bài đăng trên mạng xã hội này <br>- Biến đổi khí hậu chắc chắn là không có thật vì Orson bỏ phiếu chống lại chuyện đó.<br>- Mùa hè năm nay mát hơn mùa hè năm ngoái.<br>- Hầu hết những người tin vào biến đổi khí hậu là những người đưa ra thuyết âm mưu. <br>Hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc Không nếu không phải.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q23_1",
+        "name": "OT3q20_1",
         "label": "Biến đổi khí hậu chắc chắn là không có thật vì Orson bỏ phiếu chống lại chuyện đó",
         "correct": "Có"
       },
       {
-        "name": "OT3q23_2",
+        "name": "OT3q20_2",
         "label": "Mùa hè năm nay mát hơn mùa hè năm ngoái",
         "correct": "Không"
       },
       {
-        "name": "OT3q23_3",
+        "name": "OT3q20_3",
         "label": "Hầu hết những người tin vào biến đổi khí hậu là những người đưa ra thuyết âm mưu.",
         "correct": "Có"
       }
     ]
   },
   {
-    "id": 24,
+    "id": 21,
     "type": "tf",
     "text": "Với mỗi câu phát biểu về cộng tác kỹ thuật số, hãy chọn Mục đích học tập hoặc Mục đích giải trí để xác định trường hợp sử dụng đúng.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q24_1",
+        "name": "OT3q21_1",
         "label": "Thêm Emoji mặt cười vào tin nhắn của bạn",
         "correct": "Giải trí"
       },
       {
-        "name": "OT3q24_2",
+        "name": "OT3q21_2",
         "label": "Tham gia hội thảo video với giáo viên và các bạn cùng lớp",
         "correct": "Học tập"
       },
       {
-        "name": "OT3q24_3",
+        "name": "OT3q21_3",
         "label": "Chia sẻ video hài hước cho bạn cùng lớp về một con gấu đang nằm trên băng",
         "correct": "Giải trí"
       }
     ]
   },
   {
-    "id": 25,
+    "id": 22,
     "type": "drag",
     "text": "Em viết email cho một công ty để yêu cầu họ giúp đỡ về dự án ở trường. Em hãy chọn các tùy chọn đúng trong hộp thoại cho email này.",
     "image": "",
@@ -510,7 +464,7 @@
     ]
   },
   {
-    "id": 26,
+    "id": 23,
     "type": "hotspot",
     "text": "Em nên gửi Emoji nào vào phần trò chuyện để thể hiện với diễn giả rằng bạn đồng ý với điều họ nói?",
     "image": "Image/SparkOT3LV3Q26.jpg",
@@ -534,7 +488,7 @@
     ]
   },
   {
-    "id": 27,
+    "id": 24,
     "type": "single",
     "text": "Em nên tìm thông tin người soạn email ở vị trí nào?",
     "image": "",
@@ -547,7 +501,7 @@
     "correct": "A"
   },
   {
-    "id": 28,
+    "id": 25,
     "type": "single",
     "text": "Em đang dự một hội thảo video trực tiếp. Em không đồng ý với một ý kiến mà diễn giả đang nói. Em nên làm gì?",
     "image": "",
@@ -569,35 +523,35 @@
     "correct": "C"
   },
   {
-    "id": 29,
+    "id": 26,
     "type": "tf",
     "text": "Với mỗi câu phát biểu, em hãy chọn Có nếu đó là ví dụ về hoạt động giao tiếp kỹ thuật số giữa các cá nhân hoặc chọn Không nếu không phải.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q29_0",
+        "name": "OT3q26_0",
         "label": "Hidden",
         "correct": "Có"
       },
       {
-        "name": "OT3q29_1",
+        "name": "OT3q26_1",
         "label": "Viết ghi chú trong một ứng dụng nhật ký trên máy tính bảng của em",
         "correct": "Không"
       },
       {
-        "name": "OT3q29_2",
+        "name": "OT3q26_2",
         "label": "Sử dụng máy ghi âm để thu lại khi em đọc một bài phát biểu",
         "correct": "Không"
       },
       {
-        "name": "OT3q29_3",
+        "name": "OT3q26_3",
         "label": "Quay video chính mình đọc thuộc lòng một kịch bản",
         "correct": "Không"
       }
     ]
   },
   {
-    "id": 30,
+    "id": 27,
     "type": "single",
     "text": "Em đang viết email cho giáo viên để hỏi về điểm của mình. Ví dụ nào sẽ là dòng chủ đề thích hợp nhất?",
     "image": "",
@@ -610,33 +564,33 @@
     "correct": "C"
   },
   {
-    "id": 31,
+    "id": 28,
     "type": "tf",
     "text": "Với mỗi câu phát biểu về cộng tác kĩ thuật số, hãy chọn Mục đích học tập hoặc mục đích giải trí để xác định trường hợp sử dụng đúng.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q31_0",
+        "name": "OT3q28_0",
         "label": "Hidden",
         "correct": "Giải trí"
       },
       {
-        "name": "OT3q31_1",
+        "name": "OT3q28_1",
         "label": "Orson bảo rằng bạn ấy sẽ quay lại ngay sau khi nói chuyện với giáo viên",
         "correct": "Học tập"
       },
       {
-        "name": "OT3q31_2",
+        "name": "OT3q28_2",
         "label": "Cảm ơn cậu đã giúp tớ làm bài tập về nhà hôm nay",
         "correct": "Học tập"
       },
       {
-        "name": "OT3q31_3",
+        "name": "OT3q28_3",
         "label": "Rian đang tìm bạn của mình ở đâu tại trận 🏈 nhưng rồi cậu ấy phải rời đi",
         "correct": "Giải trí"
       },
       {
-        "name": "OT3q31_4",
+        "name": "OT3q28_4",
         "label": "Hey tớ thấy cậu ở trung tâm mua sắm ngày hôm nay đó. Lol có BFF mới nha!",
         "correct": "Giải trí"
       }
@@ -647,111 +601,157 @@
     ]
   },
   {
-    "id": 32,
+    "id": 29,
     "type": "tf",
     "text": "Với mỗi câu phát biểu, em hãy chọn Có nếu điều đó là phù hợp trong giao tiếp kỹ thuật số hoặc chọn Không nếu không phù hợp",
     "image": "",
     "rows": [
       {
-        "name": "OT3q32_0",
+        "name": "OT3q29_0",
         "label": "Hidden",
         "correct": "Có"
       },
       {
-        "name": "OT3q32_1",
+        "name": "OT3q29_1",
         "label": "Em trả lời email của giáo viên bằng ngôn ngữ nhắn tin kiểu KLQ cho “không liên quan”",
         "correct": "Không"
       },
       {
-        "name": "OT3q32_2",
+        "name": "OT3q29_2",
         "label": "Em nhập “LÀM ƠN GIÚP TỚ” trong dòng chủ đề khi yêu cầu sự giúp đỡ từ bạn cùng lớp",
         "correct": "Không"
       },
       {
-        "name": "OT3q32_3",
+        "name": "OT3q29_3",
         "label": "Em dùng Emoji kiểu đảo mắt khi trả lời câu hỏi của thầy Hiệu trưởng về kế hoạch tập luyện của nhóm",
         "correct": "Không"
       }
     ]
   },
   {
-    "id": 33,
+    "id": 30,
     "type": "tf",
     "text": "Với mỗi câu phát biểu, em hãy chọn Có nếu đó là giao tiếp kỹ thuật số giữa các cá nhân hoặc chọn Không nếu không phải",
     "image": "",
     "rows": [
       {
-        "name": "OT3q33_1",
+        "name": "OT3q30_1",
         "label": "Một email em gửi cho giáo viên để đặt câu hỏi về bài tập được giao",
         "correct": "Có"
       },
       {
-        "name": "OT3q33_2",
+        "name": "OT3q30_2",
         "label": "Một hội thảo video giữa các thành viên trong nhóm của em với một nhóm ở trường học khác",
         "correct": "Có"
       },
       {
-        "name": "OT3q33_3",
+        "name": "OT3q30_3",
         "label": "Một tin nhắn văn bản giữa em và bạn cùng lớp",
         "correct": "Có"
       },
       {
-        "name": "OT3q33_0",
+        "name": "OT3q30_0",
         "label": "Hidden",
         "correct": "Không"
       }
     ]
   },
   {
-    "id": 34,
+    "id": 31,
     "type": "tf",
     "text": "Em nhận được Email có nội dung như sau:<br>Orson D đang tranh cử cho chức chủ tịch của câu lạc bộ khoa học. <br>  Tớ biết bạn ấy ghét khoa học vì bạn ấy chẳng bao giờ tham gia hội chợ khoa học nào cả. <br>  Bạn ấy nhận được một điểm B ở bài kiểm tra tuần trước. <br>  Với mỗi câu phát biểu trích từ email này, em hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc Không nếu không phải.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q34_0",
+        "name": "OT3q31_0",
         "label": "Hidden",
         "correct": "Có"
       },
       {
-        "name": "OT3q34_1",
+        "name": "OT3q31_1",
         "label": "Orson D đang tranh cử cho chức chủ tịch của câu lạc bộ khoa học",
         "correct": "Không"
       },
       {
-        "name": "OT3q34_2",
+        "name": "OT3q31_2",
         "label": "Tớ biết bạn ấy ghét khoa học vì bạn ấy chẳng bao giờ tham gia hội chợ khoa học nào cả.",
         "correct": "Có"
       },
       {
-        "name": "OT3q34_3",
+        "name": "OT3q31_3",
         "label": "Bạn ấy nhận được một điểm B ở bài kiểm tra tuần trước.",
         "correct": "Không"
       }
     ]
   },
   {
-    "id": 35,
+    "id": 32,
     "type": "tf",
     "text": "Với mỗi câu phát biểu, em hãy chọn Có nếu đó là một ví dụ về giao tiếp kỹ thuật số giữa các cá nhân hoặc chọn Không nếu không phải.",
     "image": "",
     "rows": [
       {
-        "name": "OT3q35_1",
+        "name": "OT3q32_1",
         "label": "Một bình luận trên mạng xã hội trả lời câu hỏi từ một người bạn",
         "correct": "Đúng"
       },
       {
-        "name": "OT3q35_2",
+        "name": "OT3q32_2",
         "label": "Một cuộc gọi điện thoại cho gia sư của em để nhờ trợ giúp về một bài tập",
         "correct": "Đúng"
       },
       {
-        "name": "OT3q35_3",
+        "name": "OT3q32_3",
         "label": "Một cuộc trò chuyện video giữa em và bạn cùng lớp",
         "correct": "Đúng"
       }
     ]
+  },
+  {
+    "id": 33,
+    "type": "single",
+    "text": "Em hãy cho biết, loại trực quan hóa dữ liệu nào là tốt nhất để so sánh các danh mục hoặc nhóm dữ liệu khác nhau?",
+    "image": "",
+    "options": [
+      { "value": "A", "label": "A. Biểu đồ phân tán (Scatter Plot)" },
+      { "value": "B", "label": "B. Biểu đồ đường (Line Graphs)" },
+      { "value": "C", "label": "C. Bảng (Table)" },
+      { "value": "D", "label": "D. Biểu đồ Histogram" }
+    ],
+    "correct": "B"
+  },
+  {
+    "id": 34,
+    "type": "drag",
+    "text": "Em hãy di chuyển từng hành động từ danh sách ở bên phải sang phím tắt tương ứng ở bên trái",
+    "image": "",
+    "items": [
+      { "id": "item1", "label": "Hoàn tác (Undo)", "target": "zone1" },
+      { "id": "item2", "label": "Cắt (Cut)", "target": "zone2" },
+      { "id": "item3", "label": "Sao chép (Copy)", "target": "zone3" },
+      { "id": "item4", "label": "Dán (Paste)", "target": "zone4" },
+      { "id": "item5", "label": "Lưu (Save)", "target": "zone5" }
+    ],
+    "zones": [
+      { "id": "zone1", "label": "Ctrl + Z" },
+      { "id": "zone2", "label": "Ctrl + X" },
+      { "id": "zone3", "label": "Ctrl + C" },
+      { "id": "zone4", "label": "Ctrl + V" },
+      { "id": "zone5", "label": "Ctrl + S" }
+    ]
+  },
+  {
+    "id": 35,
+    "type": "single",
+    "text": "Em hãy cho biết, tính năng tự động sửa lỗi chính tả khi gõ là gì?",
+    "image": "",
+    "options": [
+      { "value": "A", "label": "A. Tự động hoàn thành (Autocomplete)" },
+      { "value": "B", "label": "B. Dữ liệu (Data)" },
+      { "value": "C", "label": "C. Tự động sửa (Autocorrect)" },
+      { "value": "D", "label": "D. Chú thích cuối trang (Footnote)" }
+    ],
+    "correct": "C"
   },
   {
     "id": 36,
