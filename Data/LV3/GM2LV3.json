@@ -5,7 +5,7 @@
     "text": "Phần nào sau đây thường được tìm thấy trong một URL?",
     "image": "",
     "rows": [
-      { "name": "q1_1", "label": "Giao thức (Protocal)", "correct": "Đúng" },
+      { "name": "q1_1", "label": "Giao thức (Protocol)", "correct": "Đúng" },
       { "name": "q1_2", "label": "Tên miền (Domain name)", "correct": "Đúng" },
       {
         "name": "q1_3",
