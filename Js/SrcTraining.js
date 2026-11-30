@@ -47,18 +47,9 @@ document.addEventListener("DOMContentLoaded", () => {
     console.log(examString);
   } else examString = "Data/Quizzs.json";
   btnReset.addEventListener("click", resetCurrentQuestion);
+  btnReset.addEventListener("click", resetCurrentQuestion);
   btnMenuToggle.addEventListener("click", toggleMenuModal);
   btnCheckAnswer.addEventListener("click", checkAnswer);
-  const quizArea = document.getElementById("quizMainContent");
-  // radios / checkboxes
-  quizArea.addEventListener("change", syncActionButtonsForCurrentQuestion);
-  // drag-drop and hotspot picks change the DOM instead of firing "change"
-  new MutationObserver(syncActionButtonsForCurrentQuestion).observe(quizArea, {
-    childList: true,
-    subtree: true,
-    attributes: true,
-    attributeFilter: ["class"],
-  });
   btnFinish.addEventListener("click", finishTraining);
   btnBackToResult.addEventListener("click", backToResult);
   document.getElementById("btnReview").addEventListener("click", reviewQuiz);
@@ -68,6 +59,10 @@ document.addEventListener("DOMContentLoaded", () => {
   document
     .getElementById("menuModalClose")
     .addEventListener("click", closeMenuModal);
+  btnReview.addEventListener("click", reviewQuiz);
+  btnExit.addEventListener("click", exitToHome);
+  btnExitFromResult.addEventListener("click", exitToHome);
+  btnQuit.addEventListener("click", exitToHome);
   fetch(examString)
     .then((res) => {
       if (!res.ok) {
@@ -732,7 +727,6 @@ function checkAnswer() {
     alert("Bạn đã kiểm tra câu này rồi!");
     return;
   }
-  if (!hasAnswer(_currentQ)) return;
 
   const isCorrect = gradeQuestion(_currentQ);
 
@@ -763,23 +757,28 @@ function syncActionButtonsForCurrentQuestion() {
     ? document.getElementById(`qContainer${currentQuestionData.id}`)
     : null;
   const isChecked = container?.classList.contains("training-checked");
-  const isLastQuestion = currentQuestion === totalQuestions;
+  const lastQuestion = questions[totalQuestions - 1];
+  const lastQuestionContainer = lastQuestion
+    ? document.getElementById(`qContainer${lastQuestion.id}`)
+    : null;
+  const isLastAnswerGraded =
+    lastQuestionContainer?.classList.contains("training-checked");
 
-  btnCheckAnswer.disabled = isChecked || !hasAnswer(currentQuestionData);
+  btnCheckAnswer.disabled = isChecked;
   btnCheckAnswer.textContent = isChecked ? "Đã kiểm tra" : "Kiểm tra đáp án";
+  btnFinish.style.display = "block";
+  btnFinish.textContent = isLastAnswerGraded
+    ? "Lưu bài"
+    : "Hoàn thành luyện tập";
 
   const btnNext =
     document.querySelector(".btn-next-question") || createNextButton();
   btnNext.style.display = "none";
-
-  btnFinish.style.display = "none";
   btnCheckAnswer.style.display = "block";
 
   if (isChecked) {
     btnCheckAnswer.style.display = "none";
-    if (isLastQuestion) {
-      btnFinish.style.display = "block";
-    } else {
+    if (currentQuestion !== totalQuestions) {
       btnNext.style.display = "block";
     }
   }
@@ -853,20 +852,8 @@ function finishTraining() {
     if (isCorrect) correctCount++;
   });
 
-  const testname =
-    sessionStorage.getItem("selectedLevel") +
-    (sessionStorage.getItem("selectedExamName") || "");
-
   const reward = (100 * correctCount) / totalQuestions;
   const roundedReward = Math.round(reward);
-
-  addResult(
-    testname,
-    correctCount,
-    totalQuestions,
-    "Training",
-    buildMarks(questions, results, "Training"),
-  );
 
   document.getElementById("scoreText").innerText =
     `${correctCount} / ${totalQuestions} Câu Đúng`;
