@@ -754,82 +754,42 @@
   },
   {
     "id": 36,
-    "type": "tf",
-    "text": "Với mỗi phát biểu sau, em hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc chọn Không nếu không phải.",
+    "type": "single",
+    "text": "Ứng dụng nào cho phép hiển thị dữ liệu theo hàng,cột và tạo biểu đồ từ các giá trị?",
     "image": "",
-    "rows": [
-      {
-        "name": "OT2q36_0",
-        "label": "Hidden",
-        "correct": "Có"
-      },
-      {
-        "name": "OT2q36_1",
-        "label": "Laptop đang được giảm giá 40%",
-        "correct": "Không"
-      },
-      {
-        "name": "OT2q36_2",
-        "label": "Đặt hàng ngay hôm nay để được giao hàng miễn phí",
-        "correct": "Không"
-      },
-      {
-        "name": "OT2q36_3",
-        "label": "Chúng tôi có đủ mọi cấu hình",
-        "correct": "Không"
-      }
-    ]
+    "options": [
+      { "value": "A", "label": "A. Apple TextEdit" },
+      { "value": "B", "label": "B. Google Sheets" },
+      { "value": "C", "label": "C. Microsoft Teams" },
+      { "value": "D", "label": "D. Adobe Photoshop" }
+    ],
+    "correct": "B"
   },
   {
     "id": 37,
-    "type": "tf",
-    "text": "Với mỗi câu phát biểu trong bài đăng trên mạng xã hội này <br>- Biến đổi khí hậu chắc chắn là không có thật vì Orson bỏ phiếu chống lại chuyện đó.<br>- Mùa hè năm nay mát hơn mùa hè năm ngoái.<br>- Hầu hết những người tin vào biến đổi khí hậu là những người đưa ra thuyết âm mưu. <br>Hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc Không nếu không phải.",
+    "type": "single",
+    "text": "Em hãy cho biết, tình huống mà em nên dùng trích dẫn?",
     "image": "",
-    "rows": [
-      {
-        "name": "OT2q37_1",
-        "label": "Biến đổi khí hậu chắc chắn là không có thật vì Orson bỏ phiếu chống lại chuyện đó",
-        "correct": "Có"
-      },
-      {
-        "name": "OT2q37_2",
-        "label": "Mùa hè năm nay mát hơn mùa hè năm ngoái",
-        "correct": "Không"
-      },
-      {
-        "name": "OT2q37_3",
-        "label": "Hầu hết những người tin vào biến đổi khí hậu là những người đưa ra thuyết âm mưu.",
-        "correct": "Có"
-      }
-    ]
+    "options": [
+      { "value": "A", "label": "A. Khi em được phỏng vấn cho một bài báo" },
+      { "value": "B", "label": "B. Khi em tạo ra một tác phẩm hội họa mới trên lớp" },
+      { "value": "C", "label": "C. Khi em tạo ra bản thiết kế trang phục mới cho trường học" },
+      { "value": "D", "label": "D. Khi em đăng nội dung gốc của người khác trên mạng xã hội" }
+    ],
+    "correct": "D"
   },
   {
     "id": 38,
-    "type": "tf",
-    "text": "Em nhận được Email có nội dung như sau:<br>Orson D đang tranh cử cho chức chủ tịch của câu lạc bộ khoa học. <br>  Tớ biết bạn ấy ghét khoa học vì bạn ấy chẳng bao giờ tham gia hội chợ khoa học nào cả. <br>  Bạn ấy nhận được một điểm B ở bài kiểm tra tuần trước. <br>  Với mỗi câu phát biểu trích từ email này, em hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc Không nếu không phải.",
+    "type": "single",
+    "text": "Em đang tạo một biểu đồ thể hiện tỷ lệ phần trăm số điểm mỗi người chơi ghi được so với tổng số điểm đã ghi được trong mùa. Em nên sử dụng loại biểu đồ nào cho dạng so sánh này?",
     "image": "",
-    "rows": [
-      {
-        "name": "OT2q38_0",
-        "label": "Hidden",
-        "correct": "Có"
-      },
-      {
-        "name": "OT2q38_1",
-        "label": "Orson D đang tranh cử cho chức chủ tịch của câu lạc bộ khoa học",
-        "correct": "Không"
-      },
-      {
-        "name": "OT2q38_2",
-        "label": "Tớ biết bạn ấy ghét khoa học vì bạn ấy chẳng bao giờ tham gia hội chợ khoa học nào cả.",
-        "correct": "Có"
-      },
-      {
-        "name": "OT2q38_3",
-        "label": "Bạn ấy nhận được một điểm B ở bài kiểm tra tuần trước.",
-        "correct": "Không"
-      }
-    ]
+    "options": [
+      { "value": "A", "label": "A. Biểu đồ đường (Line Chart)" },
+      { "value": "B", "label": "B. Biểu đồ thanh (Bar Chart)" },
+      { "value": "C", "label": "C. Biểu đồ cột (Column Chart)" },
+      { "value": "D", "label": "D. Biểu đồ tròn (Pie Chart)" }
+    ],
+    "correct": "A"
   },
   {
     "id": 39,
@@ -880,49 +840,34 @@
   },
   {
     "id": 41,
-    "type": "tf",
-    "text": "Em nhận được Email có nội dung như sau:<br>Orson D đang tranh cử cho chức chủ tịch của câu lạc bộ khoa học. <br>  Tớ biết bạn ấy ghét khoa học vì bạn ấy chẳng bao giờ tham gia hội chợ khoa học nào cả. <br>  Bạn ấy nhận được một điểm B ở bài kiểm tra tuần trước. <br>  Với mỗi câu phát biểu trích từ email này, em hãy chọn Có nếu phát biểu đó có bao gồm thiên kiến hoặc Không nếu không phải.",
+    "type": "single",
+    "text": "Thông tin gì nên được đưa vào trích dẫn cho một cuốn sách?",
     "image": "",
-    "rows": [
+    "options": [
       {
-        "name": "OT2q41_0",
-        "label": "Hidden",
-        "correct": "Có"
+        "value": "A",
+        "label": "A. Tên của người đã giới thiệu cuốn sách cho bạn"
       },
+      { "value": "B", "label": "B. Tên sách và tên tác giả" },
       {
-        "name": "OT2q41_1",
-        "label": "Orson D đang tranh cử cho chức chủ tịch của câu lạc bộ khoa học",
-        "correct": "Không"
+        "value": "C",
+        "label": "C. Bìa sách trông như thế nào và có bao nhiêu trang"
       },
-      {
-        "name": "OT2q41_2",
-        "label": "Tớ biết bạn ấy ghét khoa học vì bạn ấy chẳng bao giờ tham gia hội chợ khoa học nào cả.",
-        "correct": "Có"
-      },
-      {
-        "name": "OT2q41_3",
-        "label": "Bạn ấy nhận được một điểm B ở bài kiểm tra tuần trước.",
-        "correct": "Không"
-      }
-    ]
+      { "value": "D", "label": "D. Tên của thư viện và ngày bạn kiểm tra nó" }
+    ],
+    "correct": "B"
   },
   {
     "id": 42,
     "type": "single",
-    "text": "Em hãy cho biết, ai có quyền sở hữu đối với hình ảnh mà em tìm thấy trên internet?",
+    "text": "Bạn sẽ sử dụng ứng dụng nào để tạo và quản lý bảng tính (Spreadsheet)?",
     "image": "",
     "options": [
-      { "value": "A", "label": "A. Người đã tạo và tải lên hình ảnh" },
-      { "value": "B", "label": "B. Trang web nơi hình ảnh được hiển thị" },
-      {
-        "value": "C",
-        "label": "C. Công cụ tìm kiếm em đã sử dụng để tìm hình ảnh"
-      },
-      {
-        "value": "D",
-        "label": "D. Người viết chú thích cho hình ảnh trực tuyến"
-      }
+      { "value": "A", "label": "A. Apple Pages" },
+      { "value": "B", "label": "B. Google Sheets" },
+      { "value": "C", "label": "C. Microsoft PowerPoint" },
+      { "value": "D", "label": "D. Adobe Illustrator" }
     ],
-    "correct": "A"
+    "correct": "B"
   }
 ]
