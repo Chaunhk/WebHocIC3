@@ -450,6 +450,11 @@
         "name": "OT2q22_4",
         "label": "Danh sách các món đồ bạn cần xếp vào hành lý để đi chơi",
         "correct": "Danh sách có ký hiệu đầu hàng"
+      },
+      {
+        "name": "OT2q22_5",
+        "label": "Danh sách các loài vật có trong sở thú",
+        "correct": "Danh sách có ký hiệu đầu hàng"
       }
     ]
   },
