@@ -1,0 +1,1369 @@
+[
+  {
+    "number": 1,
+    "source_id": "1",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là thành phần quan trọng nhất được sử dụng để chạy các ứng dụng?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Bộ lưu trữ",
+        "images": []
+      },
+      {
+        "text": "Bộ nhớ",
+        "images": []
+      },
+      {
+        "text": "Thẻ SIM",
+        "images": []
+      },
+      {
+        "text": "Card màn hình",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 2,
+    "source_id": "2",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào là phương pháp cho phép truy cập và cập nhật các tập tin trực tuyến?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Ổ cứng ngoài",
+        "images": []
+      },
+      {
+        "text": "Lưu trữ đám mây",
+        "images": []
+      },
+      {
+        "text": "Email",
+        "images": []
+      },
+      {
+        "text": "Bộ lưu trữ USB",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 3,
+    "source_id": "3",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, thiết bị chuột trên máy tính bảng đã được thay thế bằng những tùy chọn nào đây? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Chuột kỹ thuật số (Digital Mouse)",
+        "images": []
+      },
+      {
+        "text": "Bút chì (Pencil)",
+        "images": []
+      },
+      {
+        "text": "Màn hình cảm ứng (Touch Screen)",
+        "images": []
+      },
+      {
+        "text": "Bút cảm ứng (Stylus)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      3,
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 4,
+    "source_id": "4",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, loại kết nối không dây nào sau đây sẽ cho phép em tải hình ảnh từ máy ảnh vào máy tính?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "HDMI",
+        "images": []
+      },
+      {
+        "text": "VGA",
+        "images": []
+      },
+      {
+        "text": "RCA",
+        "images": []
+      },
+      {
+        "text": "Bluetooth",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 5,
+    "source_id": "5",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào là loại lưu trữ dữ liệu được truy cập từ xa thông qua kết nối Internet?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Đĩa CD",
+        "images": []
+      },
+      {
+        "text": "Ổ cứng ngoài",
+        "images": []
+      },
+      {
+        "text": "Bộ lưu trữ USB",
+        "images": []
+      },
+      {
+        "text": "Lưu trữ đám mây",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 6,
+    "source_id": "6",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Hầu hết các điện thoại thông minh đều có tùy chọn gói dữ liệu di động. Em hãy cho biết, tùy chọn nào sau đây mô tả chính xác dữ liệu di động là gì?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Em được phân bổ bao nhiêu thời gian để gọi điện thoại",
+        "images": []
+      },
+      {
+        "text": "Truy cập Internet không dây có tính phí, được đo bằng mức tiêu thụ dữ liệu",
+        "images": []
+      },
+      {
+        "text": "Em được phép gửi bao nhiêu tin nhắn văn bản",
+        "images": []
+      },
+      {
+        "text": "Điện thoại của em có bao nhiêu bộ nhớ",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 7,
+    "source_id": "7",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, hai lợi ích của việc tải xuống (Download) tập tin thay vì phát trực tuyến (Stream) tập tin đó là gì? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Phát trực tuyến có khả năng phát lại mượt mà hơn",
+        "images": []
+      },
+      {
+        "text": "Sau khi tải xuống hoàn tất, quá trình phát lại đáng tin cậy hơn",
+        "images": []
+      },
+      {
+        "text": "Không yêu cầu dung lượng lưu trữ",
+        "images": []
+      },
+      {
+        "text": "Không cần phải đợi trước khi chạy tập tin",
+        "images": []
+      },
+      {
+        "text": "Tập tin đã được tải xuống không yêu cầu kết nối Internet để phát lại",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2,
+      5
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 8,
+    "source_id": "8",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là cách để tăng không gian lưu trữ cho điện thoại thông minh? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Gỡ cài đặt bất kỳ trò chơi nào mà em không chơi nữa",
+        "images": []
+      },
+      {
+        "text": "Xóa ảnh cũ mà em không cần",
+        "images": []
+      },
+      {
+        "text": "Đóng tất cả các chương trình nền đang chạy",
+        "images": []
+      },
+      {
+        "text": "Truyền phát video ở định dạng SD",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1,
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 9,
+    "source_id": "9",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, phần mềm virus ảnh hưởng đến hệ thống máy tính như thế nào? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Xóa hoặc làm hỏng dữ liệu",
+        "images": []
+      },
+      {
+        "text": "Thu thập và chuyển thông tin cá nhân",
+        "images": []
+      },
+      {
+        "text": "Phá hủy bo mạch chủ",
+        "images": []
+      },
+      {
+        "text": "Liên quan đến một cuộc tấn công DoS",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1,
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 10,
+    "source_id": "10",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, thiết bị lưu trữ được đo lường bằng đơn vị nào sau đây? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Centimeters",
+        "images": []
+      },
+      {
+        "text": "Feet",
+        "images": []
+      },
+      {
+        "text": "Terabytes",
+        "images": []
+      },
+      {
+        "text": "Gigabytes",
+        "images": []
+      },
+      {
+        "text": "Inches",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      3,
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 11,
+    "source_id": "11",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Các thiết bị di động có dung lượng bộ nhớ hạn chế so với máy tính để bàn. Em hãy cho biết, tùy chọn nào sau đây có khả năng làm cho thiết bị di động của em hết dung lượng bộ nhớ?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Sạc thiết bị di động trước khi hết pin",
+        "images": []
+      },
+      {
+        "text": "Truyền phát các video HD",
+        "images": []
+      },
+      {
+        "text": "Thường xuyên quên xóa bộ nhớ đệm",
+        "images": []
+      },
+      {
+        "text": "Cài quá nhiều game",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 12,
+    "source_id": "12",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, những thiết bị nào sau đây phụ thuộc nhiều vào công nghệ lưu trữ điện toán đám mây? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Smartphone",
+        "images": []
+      },
+      {
+        "text": "Desktop",
+        "images": []
+      },
+      {
+        "text": "Tablet",
+        "images": []
+      },
+      {
+        "text": "Laptop",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1,
+      3
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 13,
+    "source_id": "13",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, loại phần mềm hệ thống nào quản lý tất cả các phần mềm và phần cứng trên máy tính?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Phần mềm tiện ích (Utility)",
+        "images": []
+      },
+      {
+        "text": "Hệ điều hành (OS)",
+        "images": []
+      },
+      {
+        "text": "Phần mềm chống virus",
+        "images": []
+      },
+      {
+        "text": "Trình điều khiển thiết bị (Driver)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 14,
+    "source_id": "14",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là thiết bị có vai trò lưu trữ thông tin cho hệ điều hành, phần mềm và phần cứng?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Bộ nhớ",
+        "images": []
+      },
+      {
+        "text": "Màn hình",
+        "images": []
+      },
+      {
+        "text": "Card âm thanh",
+        "images": []
+      },
+      {
+        "text": "Bộ nguồn",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 15,
+    "source_id": "15",
+    "type": "table",
+    "source_type": "8",
+    "points": "10",
+    "question": {
+      "text": "Với mỗi câu phát biểu về cáp và kết nối không dây, chọn Đúng hoặc Sai cho mỗi phát biểu sau.",
+      "images": []
+    },
+    "options": [],
+    "correct_indices": [],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": [],
+    "source_kind": "image_table",
+    "table": {
+      "rows": [
+        "Có thể dùng cáp USB để cấp dữ liệu và nguồn điện cho một thiết bị",
+        "Có thể dùng kết nối Bluetooth để cấp dữ liệu và nguồn điện cho một thiết bị",
+        "Có thể dùng bộ chia USB Hub để cắm nhiều thiết bị vào cùng một cổng USB duy nhất"
+      ],
+      "labels": [
+        "Đúng",
+        "Sai"
+      ],
+      "correct_indices": [
+        1,
+        2,
+        1
+      ],
+      "answer": {
+        "Có thể dùng cáp USB để cấp dữ liệu và nguồn điện cho một thiết bị": "Đúng",
+        "Có thể dùng kết nối Bluetooth để cấp dữ liệu và nguồn điện cho một thiết bị": "Sai",
+        "Có thể dùng bộ chia USB Hub để cắm nhiều thiết bị vào cùng một cổng USB duy nhất": "Đúng"
+      }
+    }
+  },
+  {
+    "number": 16,
+    "source_id": "16",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là những thiết bị có thể được ghép nối không dây với máy tính? (Chọn 4)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Wireless Mouse",
+        "images": []
+      },
+      {
+        "text": "Wired Router",
+        "images": []
+      },
+      {
+        "text": "Driver",
+        "images": []
+      },
+      {
+        "text": "Bluetooth Speakers",
+        "images": []
+      },
+      {
+        "text": "Wireless Keyboard",
+        "images": []
+      },
+      {
+        "text": "Wireless Printer",
+        "images": []
+      },
+      {
+        "text": "CD Drive",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 17,
+    "source_id": "17",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là một lợi thế lớn của máy tính bảng?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Tính di động",
+        "images": []
+      },
+      {
+        "text": "Khả năng lưu trữ",
+        "images": []
+      },
+      {
+        "text": "Sức mạnh",
+        "images": []
+      },
+      {
+        "text": "Bộ nhớ",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 18,
+    "source_id": "18",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, hạn chế của máy tính bảng so với máy tính xách tay là gì?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Không thể thực hiện cuộc gọi video",
+        "images": []
+      },
+      {
+        "text": "Một số ứng dụng sẽ không cài đặt được trên máy tính bảng",
+        "images": []
+      },
+      {
+        "text": "Không thể chỉnh sửa tài liệu",
+        "images": []
+      },
+      {
+        "text": "Không có quyền truy cập email",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 19,
+    "source_id": "19",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Trong các tùy chọn sau, tùy chọn nào là các thiết bị đầu ra (Output Device)? (Chọn 3)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Bàn di chuột cảm ứng (Touchpad)",
+        "images": []
+      },
+      {
+        "text": "Tai nghe (Headphone)",
+        "images": []
+      },
+      {
+        "text": "Loa (Speaker)",
+        "images": []
+      },
+      {
+        "text": "Bàn phím (Keyboard)",
+        "images": []
+      },
+      {
+        "text": "Máy in (Printer)",
+        "images": []
+      },
+      {
+        "text": "Chuột (Mouse)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2,
+      3,
+      5
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 20,
+    "source_id": "20",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là một thiết bị đầu vào (Input Device)?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Máy in (Printer)",
+        "images": []
+      },
+      {
+        "text": "Micro",
+        "images": []
+      },
+      {
+        "text": "Loa (Speaker)",
+        "images": []
+      },
+      {
+        "text": "Máy chiếu (Projector)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 21,
+    "source_id": "21",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, Bluetooth là gì?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Một quy trình cài đặt để kết nối hai thiết bị với nhau",
+        "images": []
+      },
+      {
+        "text": "Một loại công nghệ cần dùng dây cáp để kết nối với một thiết bị",
+        "images": []
+      },
+      {
+        "text": "Một loại công nghệ dùng phần mềm để kết nối với từ ba thiết bị trở lên",
+        "images": []
+      },
+      {
+        "text": "Công nghệ không dây tầm ngắn dùng để kết nối với một thiết bị",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 22,
+    "source_id": "22",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào dưới đây là thuật ngữ chỉ kết quả mà máy tính tạo ra, chẳng hạn như thông tin, âm thanh và hình ảnh?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Bộ nhớ (Memory)",
+        "images": []
+      },
+      {
+        "text": "Đầu ra (Output)",
+        "images": []
+      },
+      {
+        "text": "Ổ cứng (Hard Drive)",
+        "images": []
+      },
+      {
+        "text": "Hệ điều hành (OS)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 23,
+    "source_id": "23",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, chương trình nào sau đây phải được cài đặt để hệ điều hành máy tính có thể hiểu được một thiết bị máy in mới?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Installer",
+        "images": []
+      },
+      {
+        "text": "Driver",
+        "images": []
+      },
+      {
+        "text": "Wizard",
+        "images": []
+      },
+      {
+        "text": "Firewall",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 24,
+    "source_id": "24",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào dưới đây hỗ trợ chức năng cơ bản và điều khiển các phần khác nhau của máy tính?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Dữ liệu (Data)",
+        "images": []
+      },
+      {
+        "text": "Hệ điều hành (OS)",
+        "images": []
+      },
+      {
+        "text": "Đầu ra (Output)",
+        "images": []
+      },
+      {
+        "text": "Đầu vào (Input)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 25,
+    "source_id": "25",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào là những ưu điểm của điện toán đám mây? (Chọn 4)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Dung lượng lưu trữ có trả phí",
+        "images": []
+      },
+      {
+        "text": "Nhóm quyền truy cập vào cùng một tài liệu",
+        "images": []
+      },
+      {
+        "text": "Tự động sao lưu dự phòng",
+        "images": []
+      },
+      {
+        "text": "Truy cập bất cứ nơi nào có kết nối Internet",
+        "images": []
+      },
+      {
+        "text": "Cần có kết nối Internet để hoạt động",
+        "images": []
+      },
+      {
+        "text": "Khả năng chia sẻ mọi thứ với nhiều người",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 26,
+    "source_id": "26",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, loại kết nối nào để kết nối tai nghe không dây với máy tính xách tay?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Bluetooth",
+        "images": []
+      },
+      {
+        "text": "HDMI",
+        "images": []
+      },
+      {
+        "text": "Intranet",
+        "images": []
+      },
+      {
+        "text": "USB",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 27,
+    "source_id": "27",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, loại giao tiếp nào sau đây cho phép hai thiết bị giao tiếp bằng cách đặt chúng cách nhau trong vòng 2 inch?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Wi-Fi",
+        "images": []
+      },
+      {
+        "text": "Bluetooth",
+        "images": []
+      },
+      {
+        "text": "Ethernet",
+        "images": []
+      },
+      {
+        "text": "NFC (Near Field Communication)",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 28,
+    "source_id": "28",
+    "type": "table",
+    "source_type": "8",
+    "points": "10",
+    "question": {
+      "text": "Em hãy chọn theo đúng loại chức năng cho từng thiết bị sau.",
+      "images": []
+    },
+    "options": [],
+    "correct_indices": [],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": [],
+    "source_kind": "image_table",
+    "table": {
+      "rows": [
+        "Chuột (Mouse)",
+        "Bàn di chuột cảm ứng (Touchpad)",
+        "Màn hình (Monitor)",
+        "Bàn phím (Keyboard)",
+        "Máy in (Printer)"
+      ],
+      "labels": [
+        "Thiết bị đồu vào (Input Device)",
+        "Thiết bị đồu ra (Output Device)"
+      ],
+      "correct_indices": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "answer": {
+        "Chuột (Mouse)": "Thiết bị đồu vào (Input Device)",
+        "Bàn di chuột cảm ứng (Touchpad)": "Thiết bị đồu vào (Input Device)",
+        "Màn hình (Monitor)": "Thiết bị đồu ra (Output Device)",
+        "Bàn phím (Keyboard)": "Thiết bị đồu vào (Input Device)",
+        "Máy in (Printer)": "Thiết bị đồu ra (Output Device)"
+      }
+    }
+  },
+  {
+    "number": 29,
+    "source_id": "29",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào sau đây là lợi thế của việc sử dụng USB để lưu trữ các tập tin so với lưu trữ điện toán đám mây? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Các tập tin của em an toàn hơn",
+        "images": []
+      },
+      {
+        "text": "Em không cần kết nối Internet để truy cập các tập tin",
+        "images": []
+      },
+      {
+        "text": "USB có thể chứa nhiều dữ liệu hơn",
+        "images": []
+      },
+      {
+        "text": "USB không có giới hạn dung lượng",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1,
+      2
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 30,
+    "source_id": "30",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Trong các tùy chọn sau, tùy chọn nào là ứng xử phù hợp trên môi trường kỹ thuật số?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Dùng các nguồn giả trên mạng",
+        "images": []
+      },
+      {
+        "text": "Đưa sự hài hước và châm biếm vào tin nhắn",
+        "images": []
+      },
+      {
+        "text": "Đăng các thông điệp có tính phỉ báng trên mạng",
+        "images": []
+      },
+      {
+        "text": "Duy trì tính tích cực trong tin nhắn và bài đăng của em",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 31,
+    "source_id": "31",
+    "type": "table",
+    "source_type": "8",
+    "points": "10",
+    "question": {
+      "text": "Em là một người dám lên tiếng bênh vực khi gặp hành vi bắt nạt trực tuyến (Cyberbullying), em sẽ phản ứng như thế nào? \n\nVới mỗi câu phát biểu về việc lên tiếng bênh vực, em hãy chọn Đúng hoặc Sai.",
+      "images": []
+    },
+    "options": [],
+    "correct_indices": [],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": [],
+    "source_kind": "image_table",
+    "table": {
+      "rows": [
+        "Liên hệ và hỏi thăm người đang bị bắt nạt. Hỏi xem em có thể làm gì để giúp đỡ",
+        "Trả đũa người có hành vi bắt nạt",
+        "Dừng lại và nói chuyện này cho người lớn"
+      ],
+      "labels": [
+        "Đúng",
+        "Sai"
+      ],
+      "correct_indices": [
+        1,
+        2,
+        1
+      ],
+      "answer": {
+        "Liên hệ và hỏi thăm người đang bị bắt nạt. Hỏi xem em có thể làm gì để giúp đỡ": "Đúng",
+        "Trả đũa người có hành vi bắt nạt": "Sai",
+        "Dừng lại và nói chuyện này cho người lớn": "Đúng"
+      }
+    }
+  },
+  {
+    "number": 32,
+    "source_id": "32",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, tùy chọn nào là đúng khi nói đến duyệt web trực tuyến an toàn? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Em hoàn toàn an toàn miễn là em không tải xuống bất cứ thứ gì",
+        "images": []
+      },
+      {
+        "text": "Các trình duyệt có tính năng bảo mật có thể an toàn hơn các trình duyệt khác",
+        "images": []
+      },
+      {
+        "text": "Em phải xóa các tập tin Internet tạm thời",
+        "images": []
+      },
+      {
+        "text": "Chỉ cung cấp thông tin cá nhân cho các trang web an toàn",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      2,
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 33,
+    "source_id": "33",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Trong các tùy chọn sau, tùy chọn nào là một phần của dấu chân kỹ thuật số?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Điểm số của em ở trường",
+        "images": []
+      },
+      {
+        "text": "Số đôi giày mà em sở hữu",
+        "images": []
+      },
+      {
+        "text": "Những điều em nói trong tin nhắn dạng chữ với bạn bè",
+        "images": []
+      },
+      {
+        "text": "Những lượt/nội dung tìm kiếm mà em thực hiện trên Internet",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 34,
+    "source_id": "34",
+    "type": "multiple",
+    "source_type": "3",
+    "points": "10",
+    "question": {
+      "text": "Trong các tùy chọn sau, tùy chọn nào là ví dụ về hành vi hack? (Chọn 2)",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Dùng một chương trình để truy cập vào máy tính của người khác mà chưa được phép",
+        "images": []
+      },
+      {
+        "text": "Dùng tài khoản chung để đăng nhập",
+        "images": []
+      },
+      {
+        "text": "Hỏi xin mật khẩu của người khác",
+        "images": []
+      },
+      {
+        "text": "Dùng email gửi đi một loại virus máy tính có khả năng làm hại máy tính của người khác",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      1,
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  },
+  {
+    "number": 35,
+    "source_id": "35",
+    "type": "table",
+    "source_type": "8",
+    "points": "10",
+    "question": {
+      "text": "Với mỗi câu phát biểu sau đây, em hãy chọn Đúng nếu là hành vi bắt nạt trực tuyến và chọn Sai nếu không phải.",
+      "images": []
+    },
+    "options": [],
+    "correct_indices": [],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": [],
+    "source_kind": "image_table",
+    "table": {
+      "rows": [
+        "Hành vi cố ý gây bế mặt người khác bằng cách chia sẻ thông tin riêng tư",
+        "Đây là hành vi trái luật và bị cơ quan hành pháp xử lý nghiêm trọng",
+        "Hành vi gửi, đăng hoặc chia sẻ nội dung ác ý"
+      ],
+      "labels": [
+        "Đúng",
+        "Sai"
+      ],
+      "correct_indices": [
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "Hành vi cố ý gây bế mặt người khác bằng cách chia sẻ thông tin riêng tư": "Đúng",
+        "Đây là hành vi trái luật và bị cơ quan hành pháp xử lý nghiêm trọng": "Đúng",
+        "Hành vi gửi, đăng hoặc chia sẻ nội dung ác ý": "Đúng"
+      }
+    }
+  },
+  {
+    "number": 36,
+    "source_id": "36",
+    "type": "single",
+    "source_type": "2",
+    "points": "10",
+    "question": {
+      "text": "Em hãy cho biết, hack là gì?",
+      "images": []
+    },
+    "options": [
+      {
+        "text": "Dùng máy tính công cộng, như ở thư viện",
+        "images": []
+      },
+      {
+        "text": "Chơi game trực tuyến với những người khác",
+        "images": []
+      },
+      {
+        "text": "Tải một ứng dụng đáng tin",
+        "images": []
+      },
+      {
+        "text": "Xâm nhập vào một hệ thống máy tính",
+        "images": []
+      }
+    ],
+    "correct_indices": [
+      4
+    ],
+    "pairs": [],
+    "order": [],
+    "hotspot": null,
+    "resources": []
+  }
+]
