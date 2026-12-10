@@ -116,16 +116,32 @@
   },
   {
     "id": 6,
-    "type": "single",
-    "text": "Em hãy cho biết, giao thức nào đảm bảo kết nối an toàn và được mã hoá giữa trình duyệt web và trang web?",
+    "type": "drag",
+    "text": "Em hãy hoàn thành phát biểu dưới đây bằng cách chọn câu trả lời đúng.",
     "image": "",
-    "options": [
-      { "value": "A", "label": "A. SMTP" },
-      { "value": "B", "label": "B. HTTPS" },
-      { "value": "C", "label": "C. FTP" },
-      { "value": "D", "label": "D. HTTP" }
+    "items": [
+      {
+        "id": "item1",
+        "label": "Giao thức (Protocol)",
+        "target": "zone1"
+      },
+      {
+        "id": "item2",
+        "label": "Mạng (Network)",
+        "target": ""
+      },
+      {
+        "id": "item3",
+        "label": "Diễn đàn (Forum)",
+        "target": ""
+      }
     ],
-    "correct": "B"
+    "zones": [
+      {
+        "id": "zone1",
+        "label": "______________ là một bộ quy tắc được các máy tính sử dụng để giao tiếp nhau."
+      }
+    ]
   },
   {
     "id": 7,
@@ -630,13 +646,13 @@
   {
     "id": 30,
     "type": "single",
-    "text": "Em hãy cho biết, giao thức nào đảm bảo kết nối an toàn và được mã hoá giữa trình duyệt web và trang web?",
+    "text": "Em hãy cho biết, cài đặt thiết bị di động nào cho phép ứng dụng theo dõi vị trí của em?",
     "image": "",
     "options": [
-      { "value": "A", "label": "A. SMTP" },
-      { "value": "B", "label": "B. HTTPS" },
-      { "value": "C", "label": "C. FTP" },
-      { "value": "D", "label": "D. HTTP" }
+      { "value": "A", "label": "A. Cài đặt Wi-Fi" },
+      { "value": "B", "label": "B. Cài đặt vị trí" },
+      { "value": "C", "label": "C. Cài đặt độ sáng màn hình" },
+      { "value": "D", "label": "D. Cài đặt thông báo" }
     ],
     "correct": "B"
   },

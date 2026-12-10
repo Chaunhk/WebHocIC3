@@ -183,32 +183,6 @@
     "correct": "A"
   },
   {
-    "id": 37,
-    "type": "single",
-    "text": "Bạn cần chỉ ra các phần của một tài liệu. Hãy chọn đúng <b>  đề mục</b> trong phần trả lời:",
-    "image": "Image/SparkOT2LV2Q9.jpg",
-    "options": [
-      { "value": "A", "label": "A" },
-      {
-        "value": "B",
-        "label": "B"
-      },
-      {
-        "value": "C",
-        "label": "C"
-      },
-      {
-        "value": "D",
-        "label": "D"
-      },
-      {
-        "value": "E",
-        "label": "E"
-      }
-    ],
-    "correct": "C"
-  },
-  {
     "id": 10,
     "type": "drag",
     "text": "Hãy di chuyển từng thuật ngữ về tạo nội dung từ danh sách ở bên phải sang định nghĩa tương ứng ở bên trái:",
@@ -476,6 +450,11 @@
         "name": "OT2q22_4",
         "label": "Danh sách các món đồ bạn cần xếp vào hành lý để đi chơi",
         "correct": "Danh sách có ký hiệu đầu hàng"
+      },
+      {
+        "name": "OT2q22_5",
+        "label": "Danh sách các loài vật có trong sở thú",
+        "correct": "Danh sách có ký hiệu đầu hàng"
       }
     ]
   },
@@ -708,5 +687,31 @@
       { "value": "D", "label": "D. Notepad" }
     ],
     "correct": "A"
+  },
+  {
+    "id": 37,
+    "type": "single",
+    "text": "Bạn cần chỉ ra các phần của một tài liệu. Hãy chọn đúng <b>  đề mục</b> trong phần trả lời:",
+    "image": "Image/SparkOT2LV2Q9.jpg",
+    "options": [
+      { "value": "A", "label": "A" },
+      {
+        "value": "B",
+        "label": "B"
+      },
+      {
+        "value": "C",
+        "label": "C"
+      },
+      {
+        "value": "D",
+        "label": "D"
+      },
+      {
+        "value": "E",
+        "label": "E"
+      }
+    ],
+    "correct": "C"
   }
 ]
