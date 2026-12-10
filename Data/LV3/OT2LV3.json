@@ -789,7 +789,7 @@
       { "value": "C", "label": "C. Biểu đồ cột (Column Chart)" },
       { "value": "D", "label": "D. Biểu đồ tròn (Pie Chart)" }
     ],
-    "correct": "A"
+    "correct": "D"
   },
   {
     "id": 39,
@@ -819,7 +819,7 @@
       {
         "name": "OT2q40_0",
         "label": "Hidden",
-        "correct": "Không"
+        "correct": "Có"
       },
       {
         "name": "OT2q40_1",
