@@ -324,7 +324,7 @@
     "text": "Em hãy di chuyển từng thuật ngữ từ danh sách ở bên phải sang phát biểu tương ứng ở bên trái.",
     "items": [
       { "id": "item1", "label": "Data (Dữ liệu)", "target": "zone1" },
-      { "id": "item2", "label": "Infomarton (Thông tin)", "target": "zone2" },
+      { "id": "item2", "label": "Information (Thông tin)", "target": "zone2" },
       { "id": "item3", "label": "Knowledge (Kiến thức)", "target": "zone3" },
       {
         "id": "item4",
@@ -696,7 +696,7 @@
       },
       {
         "name": "OT2q33_3",
-        "label": "Chúng tôi có đủ mọi cấu hình",
+        "label": "Chúng tôi có đủ mọi kích cỡ",
         "correct": "Không"
       }
     ]
@@ -755,7 +755,7 @@
   {
     "id": 36,
     "type": "single",
-    "text": "Ứng dụng nào cho phép hiển thị dữ liệu theo hàng,cột và tạo biểu đồ từ các giá trị?",
+    "text": "Ứng dụng nào cho phép hiển thị dữ liệu theo hàng, cột và tạo biểu đồ từ các giá trị?",
     "image": "",
     "options": [
       { "value": "A", "label": "A. Apple TextEdit" },
