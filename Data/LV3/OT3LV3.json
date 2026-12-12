@@ -103,7 +103,7 @@
     "zones": [
       {
         "id": "zone1",
-        "label": "Khi tìm kiếm trên Internet, công cụ tìm kiếm đề xuất chó so với mèo khi bạn gõ đến đoạn chó so vớ"
+        "label": "Khi tìm kiếm trên Internet, công cụ tìm kiếm đề xuất \"<b>chó so với mèo</b>\" khi bạn gõ đến đoạn \"<b>chó so vớ</b>\""
       },
       {
         "id": "zone2",
@@ -111,7 +111,7 @@
       },
       {
         "id": "zone3",
-        "label": "Khi em soạn một tin nhắn để gửi cho giáo viên của mình, máy tính sửa àv thành và"
+        "label": "Khi em soạn một tin nhắn để gửi cho giáo viên của mình, máy tính sửa <b>àv</b> thành <b>và</b>"
       },
       {
         "id": "zone4",
