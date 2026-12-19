@@ -299,27 +299,27 @@
     "correct": "D"
   },
   {
-    "id": 8,
+    "id": 18,
     "type": "tf",
     "text": "Đối với mỗi phát biểu về việc đăng thông tin trên internet, bạn hãy chọn Đúng hoặc Sai cho mỗi phát biểu dưới đây.",
     "rows": [
       {
-        "name": "OT3q8_1",
+        "name": "OT3q18_1",
         "label": "Trực tuyến là mãi mãi",
         "correct": "Đúng"
       },
       {
-        "name": "OT3q8_2",
+        "name": "OT3q18_2",
         "label": "Bạn có thể xóa vĩnh viễn các tin nhắn độc hại",
         "correct": "Sai"
       },
       {
-        "name": "OT3q8_3",
+        "name": "OT3q18_3",
         "label": "Thông tin cá nhân không nên được đăng trực tuyến",
         "correct": "Đúng"
       },
       {
-        "name": "OT3q8_4",
+        "name": "OT3q18_4",
         "label": "Bạn nên gửi tin nhắn riêng cho bạn cùng lớp bằng mật khẩu của mình",
         "correct": "Sai"
       }

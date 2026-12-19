@@ -740,6 +740,7 @@ function toggleMenuModal() {
   if (modal.classList.contains("active")) {
     modal.classList.remove("active");
   } else {
+    saveCurrentQuestionAnswer();
     buildMenuGrid();
     modal.classList.add("active");
   }
@@ -765,16 +766,14 @@ function buildMenuGrid() {
     btn.innerText = position;
     btn.dataset.qid = q.id;
 
-    if (quizStorage.getItem("isSubmited") !== "true") {
-      if (sessionData[q.id]?.answered) {
-        btn.classList.add("answered");
-      }
-    } else {
+    if (Object.prototype.hasOwnProperty.call(sessionResultData, q.id)) {
       if (sessionResultData[q.id]?.correct) {
         btn.classList.add("answered");
       } else {
         btn.classList.add("wrong");
       }
+    } else if (sessionData[q.id]?.answered) {
+      btn.classList.add("answered");
     }
 
     if (position === currentQuestion) btn.classList.add("active-current");
@@ -800,12 +799,9 @@ function resultMenuBtn(id, result) {
 
 function updateProgressBar() {
   const sessionData = JSON.parse(quizStorage.getItem("testSession")) || {};
-  let answeredCount = 0;
-  for (let i = 1; i <= totalQuestions; i++) {
-    if (sessionData[i]?.answered) {
-      answeredCount++;
-    }
-  }
+  const answeredCount = questions.filter(
+    (q) => sessionData[q.id]?.answered,
+  ).length;
   const progressPercent = (answeredCount / totalQuestions) * 100;
   const progressBar = document.querySelector(".progress-bar");
   const progressContainer = document.querySelector(".progress");

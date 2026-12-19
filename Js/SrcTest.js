@@ -94,10 +94,25 @@ document.addEventListener("DOMContentLoaded", () => {
         Object.keys(savedSession).length > 0 ||
         Boolean(localStorage.getItem("currentQuestion")) ||
         Boolean(localStorage.getItem("currentTime"));
-      const shouldRestoreOrder =
-        hasActiveSession &&
-        savedOrder.questionOrder &&
-        savedOrder.questionOrder.length === questions.length;
+      const currentQuestionIds = new Set(questions.map((q) => String(q.id)));
+      const savedQuestionIds = Array.isArray(savedOrder.questionOrder)
+        ? savedOrder.questionOrder.map(String)
+        : [];
+      const hasValidSavedOrder =
+        savedQuestionIds.length === questions.length &&
+        new Set(savedQuestionIds).size === currentQuestionIds.size &&
+        savedQuestionIds.every((qid) => currentQuestionIds.has(qid));
+      const shouldRestoreOrder = hasActiveSession && hasValidSavedOrder;
+
+      if (hasActiveSession && !hasValidSavedOrder) {
+        [
+          "testSession",
+          "resultSession",
+          "currentQuestion",
+          "currentTime",
+          "isSubmited",
+        ].forEach((key) => localStorage.removeItem(key));
+      }
 
       if (!shouldRestoreOrder) {
         // Nếu chưa có session đang làm bài, tạo lại thứ tự ngẫu nhiên mới
@@ -763,6 +778,7 @@ function toggleMenuModal() {
   if (modal.classList.contains("active")) {
     modal.classList.remove("active");
   } else {
+    saveCurrentQuestionAnswer();
     buildMenuGrid();
     modal.classList.add("active");
   }
@@ -791,16 +807,14 @@ function buildMenuGrid() {
 
     // Mark the button using the question's actual saved id,
     // not the display order of questions.
-    if (localStorage.getItem("isSubmited") !== "true") {
-      if (sessionData[q.id]?.answered) {
-        btn.classList.add("answered");
-      }
-    } else {
+    if (Object.prototype.hasOwnProperty.call(sessionResultData, q.id)) {
       if (sessionResultData[q.id]?.correct) {
         btn.classList.add("answered");
       } else {
         btn.classList.add("wrong");
       }
+    } else if (sessionData[q.id]?.answered) {
+      btn.classList.add("answered");
     }
 
     if (position === currentQuestion) btn.classList.add("active-current");
@@ -829,13 +843,9 @@ function resultMenuBtn(id, result) {
 function updateProgressBar() {
   const sessionData = JSON.parse(localStorage.getItem("testSession")) || {};
 
-  // Count answered questions
-  let answeredCount = 0;
-  for (let i = 1; i <= totalQuestions; i++) {
-    if (sessionData[i]?.answered) {
-      answeredCount++;
-    }
-  }
+  const answeredCount = questions.filter(
+    (q) => sessionData[q.id]?.answered,
+  ).length;
 
   const progressPercent = (answeredCount / totalQuestions) * 100;
   const progressBar = document.querySelector(".progress-bar");
