@@ -358,7 +358,7 @@
       },
       {
         "id": "item2",
-        "label": "Họp nhóm trực tuyến với các bạn cùng lớp để cùng thực hiện một bài tập nhóm và để mỗi người đều có thể thấy được phần làm của người khác",
+        "label": "Hội thảo video",
         "target": "zone2"
       },
       {
@@ -572,6 +572,11 @@
         "name": "OT3q25_3",
         "label": "Một cuộc trò chuyện video giữa em và bạn cùng lớp",
         "correct": "Có"
+      },
+      {
+        "name": "OT3q25_0",
+        "label": "Hidden",
+        "correct": "Không"
       }
     ]
   },
